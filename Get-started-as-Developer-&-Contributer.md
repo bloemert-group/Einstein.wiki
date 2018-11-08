@@ -86,6 +86,7 @@ Use your favorite GIT client to checkout the "develop" branch or your own dedica
 ## **Setup step 4: (Re)Build whole Solution inside Visual Studio 2017**
 You are now ready to build the Einstein.sln Visual Studio 2017 solution file.
 * Make sure that you have "Debug" as Solution Configuration and "x64" as Solution Platform!
+* Make sure that you have the "...\Einstein.WebUI\wwwroot\dist" created! (Git can not handle empty directories...)
 * (Re)Build the whole solution
 
 When Einstein.WebUI project returns with error(s) about webpack.js not being present run from command line (cmd) the following statement inside the Einstein.WebUI folder:
