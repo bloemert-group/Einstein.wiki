@@ -80,5 +80,27 @@ You can use beneath SQL script for this:
                ,'admin@bloemert.com')
     GO`
 
+## **Setup step 3: GIT Checkout Develop branch**
+Use your favorite GIT client to checkout the "develop" branch or your own dedicated branch (if you are a Contributor on this project!)
+
+## **Setup step 4: (Re)Build whole Solution inside Visual Studio 2017**
+You are now ready to build the Einstein.sln Visual Studio 2017 solution file.
+* Make sure that you have "Debug" as Solution Configuration and "x64" as Solution Platform!
+* (Re)Build the whole solution
+
+When Einstein.WebUI project returns with error(s) about webpack.js not being present run from command line (cmd) the following statement inside the Einstein.WebUI folder:
+    `npm install`
+(Re)Build the Einstein.WebUI project.
+
+## **Setup step 5: Run Einstein from Visual Studio 2017**
+Use "Multiple Startup Projects" by clicking under right mouse on Solution "Set Startup Projects...": 
+* Einstein.WebAPI --> Start
+* Einstein.WebUI --> Start without debugging
+
+Click Run or hit F5....
+After a few minutes you should be able to login in using above username and password: admin / Welcome01!
+
+For contributing your code changes you can either use a Forked repository and create a Pull request from there or ask through an issue to add a change.
+
 
 
